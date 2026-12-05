@@ -7,9 +7,9 @@ EXCLUDES     := '.git/*' '.github/*' '.gitignore' 'Makefile' '$(WORKFLOW)'
 
 # Lint and coverage tools, pinned by digest. Renovate keeps them current.
 # renovate: datasource=docker depName=koalaman/shellcheck
-SHELLCHECK_IMAGE ?= koalaman/shellcheck:v0.11.0@sha256:61862eba1fcf09a484ebcc6feea46f1782532571a34ed51fedf90dd25f925a8d
+SHELLCHECK_IMAGE ?= koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
 # renovate: datasource=docker depName=kcov/kcov
-KCOV_IMAGE       ?= kcov/kcov:latest@sha256:481289ae32e55e5b733019515acd10948a4f76dfed381765577db909664fc603
+KCOV_IMAGE       ?= kcov/kcov:latest@sha256:3eb522881b4e02bda3509bc492ee50dfee37fc16f6b3ec027594b5370ab12f5e
 
 # ShellCheck runs in its pinned image. `make lint SHELLCHECK=shellcheck` uses a
 # local one instead.
