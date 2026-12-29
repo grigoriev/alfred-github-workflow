@@ -9,7 +9,7 @@ EXCLUDES     := '.git/*' '.github/*' '.gitignore' 'Makefile' '$(WORKFLOW)'
 # renovate: datasource=docker depName=koalaman/shellcheck
 SHELLCHECK_IMAGE ?= koalaman/shellcheck:v0.12.0@sha256:58f379f5dc85dd049c9795f66706745f7cf9c8638f5149f4a5b87c0d42de4149
 # renovate: datasource=docker depName=kcov/kcov
-KCOV_IMAGE       ?= kcov/kcov:latest@sha256:7cd3feac46441191e5d2389a0ffd965d7fe1f5fadb334f7b681b71bc3f9877cc
+KCOV_IMAGE       ?= kcov/kcov:latest@sha256:c19d92794ffe8075850a48c186aa7911d17a807fc70865e9a4e7fb6e8e6308a7
 
 # ShellCheck runs in its pinned image. `make lint SHELLCHECK=shellcheck` uses a
 # local one instead.
